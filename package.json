@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "concurrently": "^7.6.0",
-    "electron": "^26.0.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.0.12",
     "wait-on": "^7.0.1"
   },
